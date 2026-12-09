@@ -1,5 +1,7 @@
 # 非可換del Pezzo曲面の非AS性と超曲面表示の障害
 
+**共同研究プロジェクト：大川新之介・植田一石。** 個々の論文の著者は別途確定する。
+
 **現行版 2026-11-25 / non-as-v75。** `shinnosukeokawa/nonas-ncdp` の次数1・2・3のClifford成果を統合し、主論文を **[papers/nc-cubic-non-as.tex](papers/nc-cubic-non-as.tex) 一本** にまとめています。
 
 研究を再開する際は、最初に **[研究方針](00_research_plan.md)**、次に **[研究ノート](research/notes.tex)** を読み、必要な箇所を主論文の節ファイルで確認してください。旧リポジトリや旧版のbundleは必要ありません。
