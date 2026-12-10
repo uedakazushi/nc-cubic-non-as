@@ -13,3 +13,9 @@ GitHub main is source of truth. Push fast-forward to main after a coherent piece
 After a research milestone, first update and save the current paper, notes, research plan and README in this repository. Then read the latest `uedakazushi/research-hub` README and AGENTS.md and update the relevant concise entry (actual achievements, certainty, unresolved core, next step, dependencies, canonical paths, actual inspection date), preserving unrelated/concurrent changes. Use normal main commits without force push or Actions, and verify repository and hub updates separately. Report any failed or unverified step. Do not duplicate proofs or detailed todos in the hub.
 
 Original source projects: `uedakazushi/nc-cubic-non-as` and `shinnosukeokawa/nonas-ncdp`; this repository now contains their current mathematical results, so do not require retrieving either source for resumption. Do not delete or mutate the source repository without explicit instructions.
+
+## 関連研究からの成果受け入れ
+
+- [as-decidability](https://github.com/uedakazushi/as-decidability) をAS正則性・有限認識の一般理論の参照先とする。本研究では特にAS型ambientの認識条件・非AS反例との比較への適用を検討する。一般定理の正本は出典側、具体的な適用・分類結果の正本は本repoとする。固定commit・path・定理ラベル・正確な仮定・検証状態を明示し、適用未確認の候補を証明済みと扱わない。
+- 関連研究の担当者（Chat等）は、本repoの最新main・方針・適用指示を確認し、具体的に有用な結果を独立した外部入力欄・研究ノート等の競合しない箇所へ限定的に統合し、必要な検証の上で通常コミットによりmainへ反映してよい。現在の主担当・優先課題・実行中のSTATE、課題キュー、計算コード、編集中の節を無断で変更しない。同じ箇所の競合や大きな方針変更は記録して調整し、強行しない。共有範囲・著者・公表の合意は維持する。
+- 主担当は現在の作業を不必要に中断せず、外部成果・承認を待たない。通常の保存・再開時に最新mainの差分と適用指示を確認し、有用な外部成果を取り込む。実行中セッションの自動再読込を仮定しない。他者の変更を保持し、force push・Actionsは使わない。逆に共有可能な認識障害を一般理論側へ還元できる。実質的な数学的変更があれば既存の検証・保存・hub更新規則に従う。
